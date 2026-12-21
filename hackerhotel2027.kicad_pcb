@@ -76639,7 +76639,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.153641 -0.38)
@@ -79302,7 +79302,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.153641 -0.38)
@@ -83918,7 +83918,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.153641 0.38)
@@ -89123,7 +89123,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.153641 0.38)
@@ -93747,7 +93747,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.153641 0.38)
@@ -112318,8 +112318,8 @@
 		(render_cache "◀" 0
 			(polygon
 				(pts
-					(xy -24.237447 72.753056) (xy -24.2543 72.753056) (xy -24.2543 70.093007) (xy -24.237447 70.093007)
-					(xy -21.476526 71.414605) (xy -21.476526 71.431458)
+					(xy -24.237445 72.753056) (xy -24.254298 72.753056) (xy -24.254298 70.093007) (xy -24.237445 70.093007)
+					(xy -21.476524 71.414605) (xy -21.476524 71.431458)
 				)
 			)
 		)
