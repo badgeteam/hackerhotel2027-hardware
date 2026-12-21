@@ -75378,7 +75378,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -75429,7 +75429,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part" "C307331"
+		(property "LCSC Part" "C1525"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -80259,7 +80259,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -80310,7 +80310,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part" "C307331"
+		(property "LCSC Part" "C1525"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -94808,7 +94808,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd exclude_from_pos_files exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.153641 0.38)

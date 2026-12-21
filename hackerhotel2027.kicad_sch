@@ -50466,7 +50466,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525"
 			(at 285.75 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -50488,40 +50488,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C307331"
-			(at 285.75 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "FT Rotation Offset" ""
-			(at 285.75 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Resource" ""
-			(at 285.75 267.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
+		(property "LCSC Part" "C1525"
 			(at 285.75 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -54275,7 +54242,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2304140030_Samsung-Electro-Mechanics-CL05B104KB54PNC_C307331.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525"
 			(at 274.32 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -54297,7 +54264,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C307331"
+		(property "LCSC Part" "C1525"
 			(at 274.32 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -72107,10 +72074,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "c3afe071-e077-4b2c-9689-eb3ed128d6ba")
 		(property "Reference" "R36"
 			(at 182.118 261.5184 0)
