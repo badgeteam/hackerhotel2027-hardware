@@ -87402,7 +87402,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2k"
+		(property "Value" "5k1"
 			(at 53.213 254.762 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -87424,7 +87424,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0402WGF2001TCE_C4109.html"
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2110260030_UNI-ROYAL-Uniroyal-Elec-0402WGF5101TCE_C25905.pdf"
 			(at 52.07 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -87545,7 +87545,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C4109"
+		(property "LCSC Part" "C25905"
 			(at 52.07 256.54 0)
 			(hide yes)
 			(show_name no)
