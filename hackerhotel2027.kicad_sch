@@ -6,11 +6,12 @@
 	(paper "A3")
 	(title_block
 		(title "Hackerhotel 2027 badge")
-		(date "2026-12-08")
+		(date "2026-12-24")
 		(rev "2")
 		(company "Badge.Team")
-		(comment 1 "Copyright Stichting Badge.Team 2027")
-		(comment 2 "License: CERN-OHL-P")
+		(comment 1 "Copyright 2027 Stichting Badge.Team")
+		(comment 2 "Copyright 2027 Nicolai Electronics")
+		(comment 3 "License: CERN-OHL-P")
 	)
 	(lib_symbols
 		(symbol "Battery_Management:MCP73831-2-OT"
@@ -6408,7 +6409,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "IBAT = (1v/2k)*1000 = 0.5A"
+	(text "IBAT = (1v/5.1k)*1000 = 0.196A"
 		(exclude_from_sim no)
 		(at 48.26 278.13 0)
 		(effects
@@ -17908,7 +17909,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 241.3) (xy 109.22 251.46)
+			(xy 109.22 240.03) (xy 109.22 251.46)
 		)
 		(stroke
 			(width 0)
@@ -51307,7 +51308,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 109.22 241.3 0)
+		(at 109.22 240.03 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -51318,7 +51319,7 @@
 		(dnp no)
 		(uuid "64022692-4e2a-4bc1-99af-73b43fec24f9")
 		(property "Reference" "#PWR022"
-			(at 109.22 245.11 0)
+			(at 109.22 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51329,7 +51330,7 @@
 			)
 		)
 		(property "Value" "VBAT"
-			(at 109.22 235.966 0)
+			(at 109.22 234.696 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51339,7 +51340,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 241.3 0)
+			(at 109.22 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51350,7 +51351,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 241.3 0)
+			(at 109.22 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51361,7 +51362,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 109.22 241.3 0)
+			(at 109.22 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
